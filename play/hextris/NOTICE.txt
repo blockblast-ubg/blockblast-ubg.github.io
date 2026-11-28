@@ -1,0 +1,1 @@
+Hextris by Logan Engstrom, Garrett Finucane, Noah Moroze and Michael Yang. Copyright (C) 2018 Logan Engstrom. Distributed under GPL-3.0-or-later. See LICENSE.txt and source.zip. The fan site bundle changes framing, storage namespaces, sharing links, score reporting and analytics and keeps the original game mechanics.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blockblast-ubg.github.io/sitemap.xml
